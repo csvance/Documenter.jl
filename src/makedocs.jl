@@ -259,7 +259,8 @@ documentation of a third-party plugin. For any subtype `T <: Plugin`, the
 
 **`format`** allows the output format to be specified. The default format is
 [`Documenter.HTML`](@ref) which creates a set of HTML files, but Documenter also provides
-PDF output via the [`Documenter.LaTeX`](@ref) writer.
+PDF output via the [`Documenter.LaTeX`](@ref) writer and plain Markdown output via the
+[`Documenter.MarkdownDoc`](@ref) writer (intended for AI agent consumption).
 
 Other formats can be enabled by using other addon-packages. For example, the
 [DocumenterMarkdown](https://github.com/JuliaDocs/DocumenterMarkdown.jl) package provides

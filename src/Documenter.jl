@@ -87,6 +87,7 @@ include("docchecks.jl")
 include("writers.jl")
 include("html/HTMLWriter.jl")
 include("latex/LaTeXWriter.jl")
+include("markdown/MarkdownWriter.jl")
 
 # This is to keep DocumenterTools working:
 module Writers
@@ -96,11 +97,12 @@ end
 import .HTMLWriter: HTML, asset, RawHTMLHeadContent
 import .HTMLWriter.RD: KaTeX, MathJax, MathJax2, MathJax3
 import .LaTeXWriter: LaTeX
+import .MarkdownWriter: MarkdownDoc
 
 # User Interface.
 # ---------------
 export makedocs, deploydocs, hide, doctest, DocMeta, asset, RawHTMLHeadContent, Remotes,
-    KaTeX, MathJax, MathJax2, MathJax3
+    KaTeX, MathJax, MathJax2, MathJax3, MarkdownDoc
 
 include("makedocs.jl")
 include("deployconfig.jl")
